@@ -1,0 +1,11 @@
+Multiplication Problem:
+
+Problem: What is 50 * 3?
+
+Solution:
+The multiplication of 50 and 3 is calculated as follows:
+
+50 * 3 = 150
+
+Result:
+So, 50 * 3 = 150.
